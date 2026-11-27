@@ -1,0 +1,56 @@
+Workshop 1 - Pergjigjet
+
+Emri: Arjanis
+Mbiemri: Bekaj
+
+Varianti B
+
+1. switch-i qe jep vlere
+
+a) Ne cilin rresht fillon?
+Fillon te rreshti switch (zgjedhja).
+
+b) Cka ruan ne variabel per inputin e pare te shembullit tuaj?
+Per zgjedhjen 4, ruan "Dizajn i Lojerave" ne variablen programi dhe 1000 ne variablen cmimi.
+
+c) Cka ndodh nese e fshini rreshtin me default? Pse?
+Nese e fshijme default, nuk shfaqet mesazhi per zgjedhje te pavlefshme kur perdoruesi jep nje numer jashte intervalit 1-4.
+
+
+2. Nje kusht me && ose ||
+
+a) Ne cilin rresht eshte?
+Te kushti if (nota >= 9.5 && mosha < 25).
+
+b) Nje input ku kushti del true:
+Nota 9.6 dhe mosha 21 vjec.
+
+c) Nje input ku kushti del false:
+Nota 8.5 dhe mosha 21 vjec.
+
+
+3. Ndryshimi juaj
+
+a) Cilat rreshta i shtova ose i ndryshova?
+Shtova case 4 per Dizajn i Lojerave me cmim 1000 euro. Ndryshova kushtin e burses ne 70%, me note minimale 9.5 dhe moshe nen 25 vjec.
+
+b) Pse pikerisht aty?
+Sepse kerkesat e reja kerkojne programin e katert dhe ndryshimin e kushteve per perfitimin e burses.
+
+c) Nje input qe e provon ndryshimin, dhe output-i qe del:
+
+Input:
+Arjanis
+Bekaj
+2005
+4
+9.6
+
+Output:
+Studenti: A.B., 21 vjec
+Programi: Dizajn i Lojerave
+Nota mesatare: 9.6
+Bursa: 70%
+Pagesa fillestare: 1000.00 euro
+Zbritja: 700.00 euro
+Me burse: 300.00 euro
